@@ -12,7 +12,6 @@
 # WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 # See the License for the specific language governing permissions and
 # limitations under the License.
-######################################################################
 
 """
 Log Handlers
@@ -21,7 +20,6 @@ This module contains utility functions to set up logging
 consistently
 """
 import logging
-
 
 def init_logging(app, logger_name: str):
     """Set up logging for production"""
